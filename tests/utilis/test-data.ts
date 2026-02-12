@@ -10,3 +10,12 @@ export function generateUser() {
     }
     
 }
+
+export function registredExistingUser() {
+
+    return {
+        email: 'usethis@usethis.com',
+        password: '123456'
+    }
+    
+}
