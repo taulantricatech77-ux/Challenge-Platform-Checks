@@ -5,6 +5,6 @@ export function setExistingUser(user: { firstName: string; email: string; passwo
 }
 
 export function getExistingUser() {
-  if (!existingUser) throw new Error('No existing user set yet!');
+  if (!existingUser) throw new Error('No existing user');
   return existingUser;
 }
